@@ -1,0 +1,40 @@
+IRON DISTRICT — Premium Fitness Club
+Projeto conceitual de portfólio | versão 1.0
+
+ABRIR
+1. Extraia o ZIP.
+2. Abra iron-district/index.html no navegador, mantendo css, js e assets na mesma pasta.
+3. Para armazenamento local consistente entre páginas, use GitHub Pages ou um servidor local:
+   dentro da pasta iron-district, execute python3 -m http.server 8000
+   e abra http://localhost:8000.
+
+PUBLICAR
+Crie um repositório público chamado iron-district e envie o conteúdo da pasta iron-district.
+O index.html deve ficar na raiz do repositório. Nas configurações de Pages, selecione main e / (root).
+Não é necessário servidor de banco de dados ou backend.
+
+O QUE ESTÁ INCLUÍDO
+14 páginas HTML, 22 imagens conceituais próprias, 2 folhas CSS, scripts JS, fontes locais.
+Catálogo de modalidades, favoritos, professores fictícios, três unidades, planos de demonstração,
+grade semanal com calendário e filtros, disponibilidade, matrícula fictícia, acesso de aluno demo,
+painel, agendamentos, cancelamento, histórico de presença simulada, galeria e contato demonstrativo.
+Tema claro/escuro e português/inglês.
+
+COMO TESTAR
+- Abra login.html e clique em Entrar como aluno demo. O perfil padrão é District.
+- Explore horarios.html e selecione uma aula futura. As semanas podem ser alteradas.
+- O plano Essential não permite agendamento de aulas coletivas; Pilates requer Black.
+- As três unidades são fictícias. Vila Mariana não oferece Pilates.
+- Duas aulas no mesmo horário não podem ser agendadas.
+- Em agendamentos.html é possível cancelar ou simular a presença de uma aula.
+- Em matricula.html é possível alterar plano e unidade sem fornecer dados reais.
+- Todas as escolhas ficam exclusivamente no armazenamento local deste navegador.
+- Limpar os dados do navegador apaga as simulações.
+
+IMPORTANTE
+Academia, equipes, preços, horários e cadastros são fictícios. Nenhum pagamento real é realizado,
+nenhuma senha, documento ou informação pessoal é solicitada, e mensagens não são enviadas.
+A presença é uma simulação de funcionamento, não um acompanhamento real de atividade física.
+O projeto não inclui metas corporais, calorias ou recomendações personalizadas de exercício.
+As imagens foram geradas especificamente para esta marca conceitual.
+Fontes Barlow Condensed e Manrope, licenças OFL incluídas em assets/fonts.
